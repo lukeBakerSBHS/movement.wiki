@@ -18,7 +18,7 @@ Enemies (old muliple objects for enemy info)
 
 Object  
 
-enemy 
+
 
 Enemy variables 
 
